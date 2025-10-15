@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfira Keysa Aprilita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#" class="active" onclick="showPage('home')">HOME</a></li>
+        <li><a href="#" onclick="showPage('about')">ABOUT</a></li>
+        <li><a href="#" onclick="showPage('skill')">SKILL</a></li>
+        <li><a href="#" onclick="showPage('contact')">CONTACT</a></li>
+    </ul>
+    </nav>
+    <a href="#" class="certificate-btn">CERTIFICATE &gt;&gt;</a>
+  </header>
+
+  <!-- FOTO TETAP DI KANAN -->
+  <div class="photo-fixed">
+    <img src="alfira.jpg" alt="Foto Alfira">
+  </div>
+
+  <main>
+    <!-- 🏠 HOME PAGE -->
+    <section id="home" class="page active">
+      <div class="text-box">
+        <h2>📍 Hello I'm</h2>
+        <h1>ALFIRA KEYSA APRILITA</h1>
+        <p class="student">I'm Student At <span class="school">SMKN 1 NGLEGOK</span></p>
+        <blockquote>
+          Menciptakan desain yang tidak hanya <br>
+          indah, tetapi juga berwarna
+        </blockquote>
+      </div>
+      <a href="#" class="next-button" onclick="showPage('about')">next &gt;&gt;</a>
+    </section>
+
+    <!-- 👩‍💻 ABOUT PAGE -->
+    <section id="about" class="page">
+      <div class="text-box">
+        <h2>About Me</h2>
+        <p>Nama saya <b>Alfira Keysa Aprilita</b>, siswi <b>SMKN 1 Nglegok</b> jurusan <b>TKJ</b>. 
+        TKJ bukan hanya jurusan, tapi tempat di mana ide-ide gila jadi kenyataan digital.</p>
+      </div>
+      <a href="#" class="next-button" onclick="showPage('skill')">next &gt;&gt;</a>
+    </section>
+
+    <!-- 💻 SKILL PAGE -->
+    <section id="skill" class="page">
+      <div class="text-box">
+        <h2>My Skill</h2>
+        <ul>
+          <li>Instalasi Debian & Windows</li>
+          <li>Cisco Packet Tracer</li>
+          <li>Crimping Cable</li>
+          <li>Menari (this my advantages and my hobby)</li>
+        </ul>
+      </div>
+      <a href="#" class="next-button" onclick="showPage('contact')">next &gt;&gt;</a>
+    <!-- Popup sertifikat (tersembunyi awalnya) -->
+<div id="certificate-popup" class="popup">
+  <div class="popup-content">
+    <h2>SERTIFIKAT</h2>
+    <div class="certificate-gallery">
+      <img src="sertifikat1.jpg" alt="Sertifikat 1">
+      <img src="sertifikat2.jpg" alt="Sertifikat 2">
+      <img src="sertifikat3.jpg" alt="Sertifikat 3">
+      <img src="sertifikat4.jpg" alt="Sertifikat 4">
+      <img src="sertifikat5.jpg" alt="Sertifikat 5">
+    </div>
+    <p class="note">*sertifikat fortinet yang lainnya dah ilang :(</p>
+    <button id="closePopup" class="return-btn">&lt;&lt; return</button>
+  </div>
+</div>
+    </section>
+
+    <!-- 🏆 CERTIFICATE PAGE -->
+    <section id="certificate" class="page">
+      <div class="content">
+        <section class="text-box">
+          <h2>My Certificate</h2>
+          <div class="certificate-gallery">
+            <img src="sertifikat1.jpeg" alt="Sertifikat 1">
+            <img src="sertifikat2.jpeg" alt="Sertifikat 2">
+            <img src="sertifikat3.jpeg" alt="Sertifikat 3">
+            <img src="sertifikat4.jpeg" alt="Sertifikat 4">
+            <img src="sertifikat5.jpeg" alt="Sertifikat 5">
+            <img src="sertifikat6.jpeg" alt="Sertifikat 6">
+          </div>
+          <p class="note">*sertifikat fortinetnya dah ilang :(</p>
+        </section>
+      </div>
+      <a href="#" class="next-button" onclick="showPage('skill')">&lt;&lt; return</a>
+    </section>
+
+
+
+    <!-- 💌 CONTACT PAGE -->
+    <section id="contact" class="page">
+      <div class="text-box">
+        <h2>Contact Me</h2>
+        <p>📧 Email: <b><a href="alfiraaprilita2509@gmail.com" target="_blank">alfiraaprilita2509@gmail.com</a></b><br>
+        📱 Instagram: <b><a href="https://www.instagram.com/alfira.personal/?igsh=em41a3NrMmRibDZx#" target="_blank">alfira,personal</a></b><br>
+        📱 WhatsApp: <b><a href="https://wa.me/6285791581885" target="_blank">Wa Me</a></b><br>
+      📍 Maps: <b><a href="https://www.google.com/maps?q=-6.200000,106.816666" target="_blank">My Home</a></b>
+      </div>
+      <a href="#" class="next-button" onclick="showPage('home')">next &gt;&gt;</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
